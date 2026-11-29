@@ -14,8 +14,7 @@
 <meta property="og:url" content="https://herenciasteakhouse.com/">
 <meta property="og:image" content="https://herenciasteakhouse.com/img/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script>/* Switches reopening copy to "now open" at 11 AM ET, Nov 30 2026 */if(Date.now()>=Date.UTC(2026,10,30,16))document.documentElement.classList.add('is-open')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Herencia Argentina Steakhouse","url":"https://herenciasteakhouse.com/","image":"https://herenciasteakhouse.com/img/hero.jpg","telephone":"+1-954-573-9212","email":"info@herenciasteakhouse.com","address":{"@type":"PostalAddress","streetAddress":"4372 N State Rd 7","addressLocality":"Coral Springs","addressRegion":"FL","postalCode":"33073","addressCountry":"US"},"servesCuisine":["Argentine","Steakhouse"],"acceptsReservations":true,"menu":"https://herenciasteakhouse.com/#menu","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"23:00"}],"sameAs":["https://www.instagram.com/herenciasteak/","https://www.facebook.com/profile.php?id=61596795687360"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Herencia Argentina Steakhouse","url":"https://herenciasteakhouse.com/","image":"https://herenciasteakhouse.com/img/hero.jpg","telephone":"+1-954-573-9212","email":"info@herenciasteakhouse.com","address":{"@type":"PostalAddress","streetAddress":"4372 N State Rd 7","addressLocality":"Coral Springs","addressRegion":"FL","postalCode":"33073","addressCountry":"US"},"servesCuisine":["Argentine","Steakhouse"],"acceptsReservations":true,"priceRange":"$$$","menu":"https://herenciasteakhouse.com/#menu","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"23:00"}],"sameAs":["https://www.instagram.com/herenciasteak/","https://www.facebook.com/profile.php?id=61596795687360"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Figtree:wght@400;500;600&display=swap">
@@ -74,10 +73,6 @@ header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backgroun
 .hero h1 .rule{display:flex;align-items:center;justify-content:center;gap:14px;font:500 clamp(11px,1.4vw,15px)/1 var(--body);letter-spacing:.5em;margin-top:14px;color:var(--ink)}
 .hero h1 .rule::before,.hero h1 .rule::after{content:"";width:40px;height:1px;background:currentColor}
 .hero .lede{font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.6vw,28px);line-height:1.4;max-width:34ch}
-.countdown{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.countdown div{min-width:78px;padding:12px 8px;border:1px solid var(--line);background:rgba(11,38,36,.7)}
-.countdown b{display:block;font:400 30px/1 var(--display);font-variant-numeric:tabular-nums}
-.countdown small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 
 section{border-top:1px solid var(--line)}
@@ -210,7 +205,6 @@ html[lang="es"] [data-l="en"]{display:none}
 /* Audit 2026-11: skip link, opening-day copy switch, mobile nav + action bar */
 .skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--gold);color:var(--green-deep);padding:10px 14px;font-weight:600;text-decoration:none}
 .skip:focus{top:12px}
-html.is-open [data-phase="pre"],html:not(.is-open) [data-phase="post"]{display:none!important}
 .nav ul a{transition:color .2s}
 .nav ul a:focus-visible{color:var(--ink)}
 .nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:999px;width:42px;height:36px;color:var(--ink);cursor:pointer;align-items:center;justify-content:center;padding:0}
@@ -231,6 +225,21 @@ html.is-open [data-phase="pre"],html:not(.is-open) [data-phase="post"]{display:n
   footer{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
 }
 @media (max-width:380px){.nav .mark small{display:none}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mtitle{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;min-width:0}
+.mtag{font:600 10px/1 var(--body);letter-spacing:.06em;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:3px 5px;text-decoration:none;cursor:help}
+.mmeta{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
+.mprice{font-family:var(--display);font-size:20px;color:var(--gold);font-variant-numeric:tabular-nums}
+.mfine{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);display:grid;gap:8px;color:var(--muted);font-size:13px;line-height:1.55}
+.mfine b{color:var(--ink);font-weight:600}
+.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.wtable{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.wtable th{font:600 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:right;padding:10px 0 10px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+.wtable td{padding:14px 0 14px 14px;border-bottom:1px solid var(--line);text-align:right;vertical-align:baseline;color:var(--gold);font-family:var(--display);font-size:18px;width:64px}
+.wtable th:first-child,.wtable td:first-child{text-align:left;padding-left:0;width:auto}
+.wtable td:first-child{font:15px/1.4 var(--body);color:var(--muted)}
+.wtable td:first-child b{display:block;font:500 20px/1.25 var(--serif);color:var(--ink)}
+@media (max-width:700px){.wgrid{grid-template-columns:1fr}.mprice{font-size:18px}}
 @media (max-width:640px){.res-card{padding:20px}.res-row3,.res-row3.res-eq{grid-template-columns:1fr}}
 </style>
 </head>
@@ -238,8 +247,7 @@ html.is-open [data-phase="pre"],html:not(.is-open) [data-phase="post"]{display:n
 <a class="skip" href="#top"><span data-l="en">Skip to content</span><span data-l="es">Ir al contenido</span></a>
 
 <div class="notice"><div class="wrap">
-  <span data-phase="pre"><span data-l="en">New ownership · Grand reopening Monday, November 30 · 11 AM</span><span data-l="es">Nuevos dueños · Gran reapertura el lunes 30 de noviembre · 11 h</span></span>
-  <span data-phase="post"><span data-l="en">Now open under new ownership · Every day, 11&nbsp;AM&nbsp;–&nbsp;11&nbsp;PM</span><span data-l="es">Abiertos con nuevos dueños · Todos los días de 11 a 23 h</span></span>
+  <span><span data-l="en">Now open under new ownership · Every day, 11&nbsp;AM&nbsp;–&nbsp;11&nbsp;PM</span><span data-l="es">Abiertos con nuevos dueños · Todos los días de 11 a 23 h</span></span>
 </div></div>
 
 <header class="nav"><div class="wrap">
@@ -266,21 +274,12 @@ html.is-open [data-phase="pre"],html:not(.is-open) [data-phase="post"]{display:n
   <img src="img/hero.jpg" alt="Steaks over open flames on the parrilla" fetchpriority="high">
   <div class="wrap">
     <h1>HERENCIA<span class="sub"> ARGENTINA</span><span class="rule"> STEAKHOUSE</span></h1>
-    <p class="lede" data-phase="pre">
-      <span data-l="en">The Argentine parrilla of Coral Springs is lit again. A new chapter begins November&nbsp;30.</span>
-      <span data-l="es">La parrilla argentina de Coral Springs vuelve a encenderse. Un nuevo capítulo empieza el 30 de&nbsp;noviembre.</span>
-    </p>
-    <p class="lede" data-phase="post">
+    <p class="lede">
       <span data-l="en">The Argentine parrilla of Coral Springs is lit again. Steaks over open fire, every day from 11&nbsp;AM.</span>
       <span data-l="es">La parrilla argentina de Coral Springs volvió a encenderse. Cortes a las brasas, todos los días desde las 11.</span>
     </p>
-    <div class="countdown" id="countdown" role="timer" aria-label="Time until reopening" data-phase="pre">
-      <div><b id="cd-d">14</b><small data-l="en">Days</small><small data-l="es">Días</small></div>
-      <div><b id="cd-h">00</b><small data-l="en">Hours</small><small data-l="es">Horas</small></div>
-      <div><b id="cd-m">00</b><small data-l="en">Min</small><small data-l="es">Min</small></div>
-    </div>
     <div class="cta-row">
-      <a class="btn btn-solid" href="#reserve"><span data-phase="pre"><span data-l="en">Book opening night</span><span data-l="es">Reservá la reapertura</span></span><span data-phase="post"><span data-l="en">Book a table</span><span data-l="es">Reservá tu mesa</span></span></a>
+      <a class="btn btn-solid" href="#reserve"><span><span data-l="en">Book a table</span><span data-l="es">Reservá tu mesa</span></span></a>
       <a class="btn btn-ghost" href="#menu"><span data-l="en">View the menu</span><span data-l="es">Ver el menú</span></a>
     </div>
   </div>
@@ -316,10 +315,9 @@ html.is-open [data-phase="pre"],html:not(.is-open) [data-phase="post"]{display:n
     <span class="eyebrow"><span data-l="en">Herencia means heritage</span><span data-l="es">Nuestra herencia</span></span>
     <h2 style="color:var(--ink)"><span data-l="en">Same fire. New hands at the grill.</span><span data-l="es">El mismo fuego. Nuevas manos en la parrilla.</span></h2>
     <p class="quote">El sabor de la Argentina, <em>para compartir en cada encuentro.</em></p>
-    <p data-l="en">That line is painted on our wall, and it's still the idea. Herencia reopens under <strong>new ownership</strong>: an Argentine table where the asado takes its time, the empanadas come out of the kitchen hot, and the wine is Malbec.</p>
-    <p data-l="es">Esa frase está en nuestra pared y sigue siendo la idea. Herencia reabre con <strong>nuevos dueños</strong>: una mesa argentina donde el asado se toma su tiempo, las empanadas salen calentitas de la cocina y el vino es Malbec.</p>
-    <div data-phase="pre"><p data-l="en">Come by on November 30, say hello, and tell us what you'd like to see on the table.</p><p data-l="es">Vení el 30 de noviembre, saludanos y contanos qué te gustaría encontrar en la mesa.</p></div>
-    <div data-phase="post"><p data-l="en">Come by, say hello, and tell us what you'd like to see on the table.</p><p data-l="es">Vení, saludanos y contanos qué te gustaría encontrar en la mesa.</p></div>
+    <p data-l="en">That line is painted on our wall, and it's still the idea. Herencia is back under <strong>new ownership</strong>: an Argentine table where the asado takes its time, the empanadas come out of the kitchen hot, and the wine is Malbec.</p>
+    <p data-l="es">Esa frase está en nuestra pared y sigue siendo la idea. Herencia vuelve con <strong>nuevos dueños</strong>: una mesa argentina donde el asado se toma su tiempo, las empanadas salen calentitas de la cocina y el vino es Malbec.</p>
+    <div><p data-l="en">Come by, say hello, and tell us what you'd like to see on the table.</p><p data-l="es">Vení, saludanos y contanos qué te gustaría encontrar en la mesa.</p></div>
   </div>
 </div></section>
 
@@ -332,8 +330,8 @@ html.is-open [data-phase="pre"],html:not(.is-open) [data-phase="post"]{display:n
     <div class="dish">
       <div class="photo"><img src="img/grill.jpg" alt="Salted skirt steak on the grill" loading="lazy" decoding="async"></div>
       <span class="es" data-l="en">Entraña</span><span class="es" data-l="es">El clásico argentino</span><h3 data-l="en">Skirt steak</h3><h3 data-l="es">Entraña</h3>
-      <p data-l="en">Twelve ounces on a hot grill, with house-made chimichurri. The Argentine favorite.</p>
-      <p data-l="es">Doce onzas a la parrilla bien caliente, con chimichurri casero. La favorita de los argentinos.</p>
+      <p data-l="en">Ten ounces on a hot grill, with house-made chimichurri. The Argentine favorite.</p>
+      <p data-l="es">Diez onzas a la parrilla bien caliente, con chimichurri casero. La favorita de los argentinos.</p>
     </div>
     <div class="dish">
       <div class="photo"><img src="img/steak.jpg" alt="Grilled steak sliced to show a pink center" loading="lazy" decoding="async"></div>
@@ -349,134 +347,226 @@ html.is-open [data-phase="pre"],html:not(.is-open) [data-phase="post"]{display:n
     </div>
   </div>
   <div class="mtabs" role="tablist" aria-label="Menu sections">
-    <button type="button" role="tab" id="mt-grill" aria-controls="mp-grill" aria-selected="true"><span data-l="en">From the grill</span><span data-l="es">Parrilla</span></button><button type="button" role="tab" id="mt-starters" aria-controls="mp-starters" aria-selected="false"><span data-l="en">Appetizers</span><span data-l="es">Entradas</span></button><button type="button" role="tab" id="mt-salads" aria-controls="mp-salads" aria-selected="false"><span data-l="en">Salads</span><span data-l="es">Ensaladas</span></button><button type="button" role="tab" id="mt-pastas" aria-controls="mp-pastas" aria-selected="false"><span data-l="en">Pastas</span><span data-l="es">Pastas</span></button><button type="button" role="tab" id="mt-milanesas" aria-controls="mp-milanesas" aria-selected="false"><span data-l="en">Milanesas</span><span data-l="es">Milanesas</span></button><button type="button" role="tab" id="mt-sandwiches" aria-controls="mp-sandwiches" aria-selected="false"><span data-l="en">Sandwiches</span><span data-l="es">Sándwiches</span></button><button type="button" role="tab" id="mt-sides" aria-controls="mp-sides" aria-selected="false"><span data-l="en">Sides &amp; kids</span><span data-l="es">Guarniciones y niños</span></button><button type="button" role="tab" id="mt-desserts" aria-controls="mp-desserts" aria-selected="false"><span data-l="en">Desserts</span><span data-l="es">Postres</span></button>
+  <button type="button" role="tab" id="mt-grill" aria-controls="mp-grill" aria-selected="true"><span data-l="en">From the grill</span><span data-l="es">Parrilla</span></button>
+  <button type="button" role="tab" id="mt-starters" aria-controls="mp-starters" aria-selected="false"><span data-l="en">Appetizers</span><span data-l="es">Entradas</span></button>
+  <button type="button" role="tab" id="mt-salads" aria-controls="mp-salads" aria-selected="false"><span data-l="en">Salads</span><span data-l="es">Ensaladas</span></button>
+  <button type="button" role="tab" id="mt-pastas" aria-controls="mp-pastas" aria-selected="false">Pastas</button>
+  <button type="button" role="tab" id="mt-milanesas" aria-controls="mp-milanesas" aria-selected="false">Milanesas</button>
+  <button type="button" role="tab" id="mt-sandwiches" aria-controls="mp-sandwiches" aria-selected="false"><span data-l="en">Sandwiches</span><span data-l="es">Sándwiches</span></button>
+  <button type="button" role="tab" id="mt-sides" aria-controls="mp-sides" aria-selected="false"><span data-l="en">Sides &amp; kids</span><span data-l="es">Guarniciones y niños</span></button>
+  <button type="button" role="tab" id="mt-desserts" aria-controls="mp-desserts" aria-selected="false"><span data-l="en">Desserts</span><span data-l="es">Postres</span></button>
+  <button type="button" role="tab" id="mt-wine" aria-controls="mp-wine" aria-selected="false"><span data-l="en">Wine list</span><span data-l="es">Vinos</span></button>
   </div>
   <div class="mpanels">
 <div class="mpanel" role="tabpanel" id="mp-grill" aria-labelledby="mt-grill">
-<h3 class="mpanel-title"><span><span data-l="en">From the grill</span><span data-l="es">Parrilla</span></span></h3>
-<div class="mgroup">
-<h4><span data-l="en">Individual cuts</span><span data-l="es">Cortes individuales</span></h4>
+<h3 class="mpanel-title"><span data-l="en">From the grill</span><span data-l="es">Parrilla</span></h3>
+<div class="mgroup"><h4><span data-l="en">Individual cuts</span><span data-l="es">Cortes individuales</span></h4>
 <ul class="mlist">
-<li><div class="mname"><b><span data-l="en">Filet Mignon</span><span data-l="es">Lomo</span></b><small class="msize">8 oz</small></div><p data-l="en">Center-cut beef tenderloin with roasted garlic and Malbec reduction.</p><p data-l="es">Centro de lomo con ajo asado y reducción de Malbec.</p></li>
-<li><div class="mname"><b><span data-l="en">Ribeye</span><span data-l="es">Ojo de bife</span></b><small class="msize">16 oz</small></div><p data-l="en">Rich and juicy ribeye finished with rosemary butter and smoked sea salt.</p><p data-l="es">Ojo de bife jugoso, terminado con manteca de romero y sal marina ahumada.</p></li>
-<li><div class="mname"><b><span data-l="en">New York Strip</span><span data-l="es">Bife de chorizo</span></b><small class="msize">14 oz</small></div><p data-l="en">Grilled strip steak with house-made chimichurri and roasted garlic.</p><p data-l="es">Bife de chorizo a la parrilla con chimichurri casero y ajo asado.</p></li>
-<li><div class="mname"><b><span data-l="en">Flap Steak</span><span data-l="es">Vacío</span></b><small class="msize">12 oz</small></div><p data-l="en">Whole grilled flap steak finished with chimichurri and fresh herbs.</p><p data-l="es">Vacío entero a la parrilla, terminado con chimichurri y hierbas frescas.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Filet Mignon*</span><span data-l="es">Lomo*</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><small class="msize">8 oz</small><span class="mprice">58</span></span></div><p data-l="en">Center-cut beef tenderloin with roasted garlic and Malbec reduction.</p><p data-l="es">Centro de lomo con ajo asado y reducción de Malbec.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Ribeye*</span><span data-l="es">Ojo de bife*</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><small class="msize">16 oz</small><span class="mprice">64</span></span></div><p data-l="en">Ribeye finished with rosemary butter and smoked sea salt.</p><p data-l="es">Terminado con manteca de romero y sal marina ahumada.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">New York Strip*</span><span data-l="es">Bife de chorizo*</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><small class="msize">14 oz</small><span class="mprice">58</span></span></div><p data-l="en">Grilled strip steak with chimichurri and roasted garlic.</p><p data-l="es">A la parrilla con chimichurri y ajo asado.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Flap Steak*</span><span data-l="es">Vacío*</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><small class="msize">12 oz</small><span class="mprice">39</span></span></div><p data-l="en">Whole grilled flap steak with salsa criolla and fresh herbs.</p><p data-l="es">Vacío entero a la parrilla con salsa criolla y hierbas frescas.</p></li>
 </ul>
 </div>
-<div class="mgroup">
-<h4><span data-l="en">Argentine favorites</span><span data-l="es">Clásicos argentinos</span></h4>
+<div class="mgroup"><h4><span data-l="en">Argentine favorites</span><span data-l="es">Clásicos argentinos</span></h4>
 <ul class="mlist">
-<li><div class="mname"><b><span data-l="en">Short Ribs / Asado de Tira</span><span data-l="es">Asado de tira</span></b><small class="msize">16 oz</small></div><p data-l="en">Cross-cut beef ribs served with chimichurri and charred lemon.</p><p data-l="es">Costillar en corte transversal con chimichurri y limón grillado.</p></li>
-<li><div class="mname"><b>Picanha</b><small class="msize">12 oz</small></div><p data-l="en">Grilled top sirloin cap served with roasted onions and peppers.</p><p data-l="es">Tapa de cuadril a la parrilla con cebollas y morrones asados.</p></li>
-<li><div class="mname"><b><span data-l="en">Skirt Steak / Entraña</span><span data-l="es">Entraña</span></b><small class="msize">12 oz</small></div><p data-l="en">Grilled skirt steak served with house-made chimichurri.</p><p data-l="es">Entraña a la parrilla con chimichurri casero.</p></li>
-<li><div class="mname"><b><span data-l="en">Argentine Mixed Grill for Two</span><span data-l="es">Parrillada argentina para dos</span></b><small class="msize">32 oz</small></div><p data-l="en">A selection of beef cuts, chorizo, morcilla, sweetbreads, and provoleta.</p><p data-l="es">Selección de cortes, chorizo, morcilla, mollejas y provoleta.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Argentine Short Ribs*</span><span data-l="es">Asado de tira*</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><small class="msize">16 oz</small><span class="mprice">42</span></span></div><p data-l="en">Cross-cut beef ribs with chimichurri and charred lemon.</p><p data-l="es">Costillar en corte transversal con chimichurri y limón grillado.</p></li>
+<li><div class="mname"><span class="mtitle"><b>Picanha*</b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><small class="msize">12 oz</small><span class="mprice">38</span></span></div><p data-l="en">Grilled top sirloin cap with roasted onions and peppers.</p><p data-l="es">Tapa de cuadril a la parrilla con cebollas y morrones asados.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Skirt Steak / Entraña*</span><span data-l="es">Entraña*</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><small class="msize">10 oz</small><span class="mprice">49</span></span></div><p data-l="en">Grilled skirt steak served with house-made chimichurri.</p><p data-l="es">Entraña a la parrilla con chimichurri casero.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Argentine Mixed Grill for Two*</span><span data-l="es">Parrillada argentina para dos*</span></b> <abbr class="mtag" title="Gluten-free available">GFA</abbr></span><span class="mmeta"><small class="msize">32 oz</small><span class="mprice">82</span></span></div><p data-l="en">Beef cuts, chorizo, morcilla, sweetbreads, and provoleta.</p><p data-l="es">Cortes, chorizo, morcilla, mollejas y provoleta.</p></li>
 </ul>
-<p class="mnote"><span data-l="en">All grill selections are prepared to order and served with your choice of one side.</span><span data-l="es">Todos los cortes se hacen al momento y vienen con una guarnición a elección.</span></p>
+</div>
+<div class="mgroup"><h4><span data-l="en">Seafood</span><span data-l="es">Pescados</span></h4>
+<ul class="mlist">
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Whole Branzino</span><span data-l="es">Lubina entera</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">42</span></span></div><p data-l="en">Whole grilled Mediterranean sea bass with lemon, fresh herbs, and extra-virgin olive oil.</p><p data-l="es">Lubina mediterránea entera a la parrilla con limón, hierbas frescas y aceite de oliva extra virgen.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Atlantic Salmon*</span><span data-l="es">Salmón del Atlántico*</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><small class="msize">8 oz</small><span class="mprice">36</span></span></div><p data-l="en">Grilled Atlantic salmon with lemon-herb butter and capers.</p><p data-l="es">Salmón a la parrilla con manteca de limón y hierbas, y alcaparras.</p></li>
+</ul>
+<p class="mnote"><span data-l="en">All beef cuts are Certified Angus Beef®. Every grill and seafood plate is cooked to order and comes with one side of your choice.</span><span data-l="es">Todos nuestros cortes son Certified Angus Beef®. Carnes y pescados se hacen al momento y vienen con una guarnición a elección.</span></p>
 </div>
 </div>
 <div class="mpanel" role="tabpanel" id="mp-starters" aria-labelledby="mt-starters">
-<h3 class="mpanel-title"><span><span data-l="en">Appetizers</span><span data-l="es">Entradas</span></span></h3>
+<h3 class="mpanel-title"><span data-l="en">Appetizers</span><span data-l="es">Entradas</span></h3>
 <div class="mgroup">
 <ul class="mlist">
-<li><div class="mname"><b><span data-l="en">Argentine Empanadas</span><span data-l="es">Empanadas argentinas</span></b></div><p data-l="en">Choice of beef, caprese, or onion and cheese. Served with chimichurri.</p><p data-l="es">De carne, caprese o cebolla y queso. Con chimichurri.</p></li>
-<li><div class="mname"><b><span data-l="en">Carpaccio di Manzo</span><span data-l="es">Carpaccio di manzo</span></b></div><p data-l="en">Thinly sliced eye of round, arugula, shaved Parmesan, lemon, truffle oil, and black pepper.</p><p data-l="es">Peceto en láminas finas, rúcula, lascas de parmesano, limón, aceite de trufa y pimienta negra.</p></li>
-<li><div class="mname"><b><span data-l="en">Argentine Chorizo</span><span data-l="es">Chorizo argentino</span></b></div><p data-l="en">Grilled Argentine sausage served with house-made chimichurri.</p><p data-l="es">Chorizo a la parrilla con chimichurri casero.</p></li>
-<li><div class="mname"><b>Morcilla</b></div><p data-l="en">Grilled Argentine blood sausage served with chimichurri.</p><p data-l="es">Morcilla argentina a la parrilla con chimichurri.</p></li>
-<li><div class="mname"><b><span data-l="en">Classic Provoleta</span><span data-l="es">Provoleta clásica</span></b></div><p data-l="en">Smoked provolone grilled with oregano and chimichurri.</p><p data-l="es">Provolone ahumado a la parrilla con orégano y chimichurri.</p></li>
-<li><div class="mname"><b><span data-l="en">Prosciutto Provoleta</span><span data-l="es">Provoleta con prosciutto</span></b></div><p data-l="en">Grilled smoked provolone topped with prosciutto and arugula.</p><p data-l="es">Provolone ahumado a la parrilla con prosciutto y rúcula.</p></li>
-<li><div class="mname"><b><span data-l="en">Sun-Dried Tomato Provoleta</span><span data-l="es">Provoleta con tomates secos</span></b></div><p data-l="en">Grilled smoked provolone with sun-dried tomatoes and fresh herbs.</p><p data-l="es">Provolone ahumado a la parrilla con tomates secos y hierbas frescas.</p></li>
-<li><div class="mname"><b><span data-l="en">Argentine Tasting Board</span><span data-l="es">Tabla argentina</span></b></div><p data-l="en">Chorizo, morcilla, provoleta, and one empanada of your choice.</p><p data-l="es">Chorizo, morcilla, provoleta y una empanada a elección.</p></li>
-<li><div class="mname"><b><span data-l="en">Country-Style Bruschetta</span><span data-l="es">Bruschetta de campo</span></b></div><p data-l="en">Toasted country bread with tomatoes, anchovies, garlic, basil, and extra-virgin olive oil.</p><p data-l="es">Pan de campo tostado con tomate, anchoas, ajo, albahaca y aceite de oliva extra virgen.</p></li>
-<li><div class="mname"><b><span data-l="en">Fried Calamari</span><span data-l="es">Rabas</span></b></div><p data-l="en">Crispy breaded calamari served with fresh lemon and house-made aioli.</p><p data-l="es">Calamares rebozados y crocantes con limón y alioli casero.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Argentine Empanadas</span><span data-l="es">Empanadas argentinas</span></b> <abbr class="mtag" title="Vegetarian option">VO</abbr></span><span class="mmeta"><span class="mprice">10</span></span></div><p data-l="en">Two empanadas: beef, caprese, or onion and cheese. Served with chimichurri.</p><p data-l="es">Dos empanadas: de carne, caprese o cebolla y queso. Con chimichurri.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Carpaccio di Manzo*</span><span data-l="es">Carpaccio di manzo*</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">21</span></span></div><p data-l="en">Thinly sliced beef tenderloin, arugula, shaved Parmesan, capers, lemon vinaigrette, and olive oil.</p><p data-l="es">Lomo en láminas finas, rúcula, lascas de parmesano, alcaparras, vinagreta de limón y aceite de oliva.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Argentine Chorizo</span><span data-l="es">Chorizo argentino</span></b></span><span class="mmeta"><span class="mprice">10</span></span></div><p data-l="en">Grilled Argentine sausage with house-made chimichurri.</p><p data-l="es">Chorizo a la parrilla con chimichurri casero.</p></li>
+<li><div class="mname"><span class="mtitle"><b>Morcilla</b></span><span class="mmeta"><span class="mprice">10</span></span></div><p data-l="en">Grilled Argentine blood sausage.</p><p data-l="es">Morcilla argentina a la parrilla.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Classic Provoleta</span><span data-l="es">Provoleta clásica</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">17</span></span></div><p data-l="en">Smoked provolone grilled with oregano and chimichurri.</p><p data-l="es">Provolone ahumado a la parrilla con orégano y chimichurri.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Prosciutto Provoleta</span><span data-l="es">Provoleta con prosciutto</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">20</span></span></div><p data-l="en">Grilled smoked provolone topped with prosciutto and arugula.</p><p data-l="es">Provolone ahumado a la parrilla con prosciutto y rúcula.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Sun-Dried Tomato Provoleta</span><span data-l="es">Provoleta con tomates secos</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">19</span></span></div><p data-l="en">Grilled smoked provolone with sun-dried tomatoes and fresh herbs.</p><p data-l="es">Provolone ahumado a la parrilla con tomates secos y hierbas frescas.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Argentine Tasting Board</span><span data-l="es">Tabla argentina</span></b></span><span class="mmeta"><span class="mprice">24</span></span></div><p data-l="en">Chorizo, morcilla, provoleta, and one empanada of your choice.</p><p data-l="es">Chorizo, morcilla, provoleta y una empanada a elección.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Fried Calamari</span><span data-l="es">Rabas</span></b></span><span class="mmeta"><span class="mprice">19</span></span></div><p data-l="en">Crispy calamari with lemon and house aioli.</p><p data-l="es">Calamares crocantes con limón y alioli casero.</p></li>
 </ul>
 </div>
 </div>
 <div class="mpanel" role="tabpanel" id="mp-salads" aria-labelledby="mt-salads">
-<h3 class="mpanel-title"><span><span data-l="en">Salads</span><span data-l="es">Ensaladas</span></span></h3>
+<h3 class="mpanel-title"><span data-l="en">Salads</span><span data-l="es">Ensaladas</span></h3>
 <div class="mgroup">
 <ul class="mlist">
-<li><div class="mname"><b><span data-l="en">Caesar Salad</span><span data-l="es">Ensalada César</span></b></div><p data-l="en">Romaine lettuce, Parmesan, croutons, and house-made Caesar dressing.</p><p data-l="es">Lechuga romana, parmesano, crutones y aderezo César casero.</p></li>
-<li><div class="mname"><b><span data-l="en">Herencia Salad</span><span data-l="es">Ensalada Herencia</span></b></div><p data-l="en">Mixed greens, smoked salmon, tomatoes, olives, and lemon vinaigrette.</p><p data-l="es">Mix de verdes, salmón ahumado, tomate, aceitunas y vinagreta de limón.</p></li>
-<li><div class="mname"><b><span data-l="en">House Salad</span><span data-l="es">Ensalada de la casa</span></b></div><p data-l="en">Arugula, prosciutto, tomatoes, fresh mozzarella, and lemon vinaigrette.</p><p data-l="es">Rúcula, prosciutto, tomate, mozzarella fresca y vinagreta de limón.</p></li>
-<li><div class="mname"><b><span data-l="en">Buenos Aires Salad</span><span data-l="es">Ensalada Buenos Aires</span></b></div><p data-l="en">Mixed greens, grilled chicken, blue cheese, avocado, hard-boiled egg, and lemon vinaigrette.</p><p data-l="es">Mix de verdes, pollo grillado, queso azul, palta, huevo duro y vinagreta de limón.</p></li>
-<li><div class="mname"><b><span data-l="en">Pampa Steak Salad</span><span data-l="es">Ensalada Pampa</span></b></div><p data-l="en">Mixed greens, grilled skirt steak, tomatoes, caramelized onions, and chimichurri vinaigrette.</p><p data-l="es">Mix de verdes, entraña a la parrilla, tomate, cebolla caramelizada y vinagreta de chimichurri.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Caesar Salad</span><span data-l="es">Ensalada César</span></b> <abbr class="mtag" title="Gluten-free available">GFA</abbr></span><span class="mmeta"><span class="mprice">16</span></span></div><p data-l="en">Romaine, Parmesan, croutons, and house Caesar dressing.</p><p data-l="es">Lechuga romana, parmesano, crutones y aderezo César casero.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Herencia Salad</span><span data-l="es">Ensalada Herencia</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">26</span></span></div><p data-l="en">Mixed greens, grilled salmon, tomatoes, olives, and lemon vinaigrette.</p><p data-l="es">Mix de verdes, salmón grillado, tomate, aceitunas y vinagreta de limón.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">House Salad</span><span data-l="es">Ensalada de la casa</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">18</span></span></div><p data-l="en">Arugula, prosciutto, tomatoes, fresh mozzarella, and lemon vinaigrette.</p><p data-l="es">Rúcula, prosciutto, tomate, mozzarella fresca y vinagreta de limón.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Buenos Aires Salad</span><span data-l="es">Ensalada Buenos Aires</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">21</span></span></div><p data-l="en">Mixed greens, grilled chicken, blue cheese, avocado, hard-boiled egg, and lemon vinaigrette.</p><p data-l="es">Mix de verdes, pollo grillado, queso azul, palta, huevo duro y vinagreta de limón.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Pampa Steak Salad*</span><span data-l="es">Ensalada Pampa*</span></b> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">32</span></span></div><p data-l="en">Mixed greens, grilled skirt steak, tomatoes, caramelized onions, and chimichurri vinaigrette.</p><p data-l="es">Mix de verdes, entraña a la parrilla, tomate, cebolla caramelizada y vinagreta de chimichurri.</p></li>
 </ul>
-<p class="mnote"><span data-l="en">Add a protein: grilled chicken, salmon or skirt steak.</span><span data-l="es">Agregale proteína: pollo grillado, salmón o entraña.</span></p>
+</div>
+<div class="mgroup"><h4><span data-l="en">Add a protein</span><span data-l="es">Agregale proteína</span></h4>
+<ul class="mlist mlist-compact">
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Grilled Chicken</span><span data-l="es">Pollo grillado</span></b></span><span class="mmeta"><span class="mprice">+7</span></span></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Salmon</span><span data-l="es">Salmón</span></b></span><span class="mmeta"><span class="mprice">+10</span></span></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Skirt Steak</span><span data-l="es">Entraña</span></b></span><span class="mmeta"><span class="mprice">+14</span></span></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Anchovies</span><span data-l="es">Anchoas</span></b></span><span class="mmeta"><span class="mprice">+3</span></span></div></li>
+</ul>
 </div>
 </div>
 <div class="mpanel" role="tabpanel" id="mp-pastas" aria-labelledby="mt-pastas">
-<h3 class="mpanel-title"><span>Pastas</span></h3>
+<h3 class="mpanel-title">Pastas</h3>
 <div class="mgroup">
 <ul class="mlist">
-<li><div class="mname"><b><span data-l="en">Ham &amp; Cheese Sorrentinos</span><span data-l="es">Sorrentinos de jamón y queso</span></b></div><p data-l="en">Ham-and-cheese sorrentinos served with Bolognese sauce.</p><p data-l="es">Sorrentinos de jamón y queso con salsa boloñesa.</p></li>
-<li><div class="mname"><b><span data-l="en">Four-Cheese Ravioli</span><span data-l="es">Ravioles cuatro quesos</span></b></div><p data-l="en">Four-cheese ravioli served with pomodoro sauce.</p><p data-l="es">Ravioles de cuatro quesos con salsa pomodoro.</p></li>
-<li><div class="mname"><b><span data-l="en">Penne alla Vodka</span><span data-l="es">Penne alla vodka</span></b></div><p data-l="en">Penne tossed in a creamy tomato-vodka sauce.</p><p data-l="es">Penne en salsa cremosa de tomate y vodka.</p></li>
-<li><div class="mname"><b><span data-l="en">Potato Gnocchi</span><span data-l="es">Ñoquis de papa</span></b></div><p data-l="en">Potato gnocchi served with basil pesto and Parmesan.</p><p data-l="es">Ñoquis de papa con pesto de albahaca y parmesano.</p></li>
-<li><div class="mname"><b>Spaghetti</b></div><p data-l="en">Choice of pomodoro, Bolognese, or butter.</p><p data-l="es">Con pomodoro, boloñesa o manteca.</p></li>
-<li><div class="mname"><b><span data-l="en">Side of Pasta</span><span data-l="es">Porción de pasta</span></b></div><p data-l="en">A smaller portion of pasta with your choice of available sauce.</p><p data-l="es">Una porción más chica, con la salsa que elijas.</p></li>
-<li><div class="mname"><b><span data-l="en">Shrimp Scampi</span><span data-l="es">Camarones scampi</span></b></div><p data-l="en">Shrimp sautéed with garlic, butter, white wine, parsley, and pasta.</p><p data-l="es">Camarones salteados con ajo, manteca, vino blanco y perejil, con pasta.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Ham &amp; Cheese Sorrentinos</span><span data-l="es">Sorrentinos de jamón y queso</span></b></span><span class="mmeta"><span class="mprice">25</span></span></div><p data-l="en">Ham and cheese sorrentinos with Bolognese sauce.</p><p data-l="es">Con salsa bolognesa.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Four-Cheese Ravioli</span><span data-l="es">Ravioles de cuatro quesos</span></b> <abbr class="mtag" title="Vegetarian">V</abbr></span><span class="mmeta"><span class="mprice">25</span></span></div><p data-l="en">Four-cheese ravioli with pomodoro sauce.</p><p data-l="es">Con salsa pomodoro.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Penne alla Vodka</span><span data-l="es">Penne alla vodka</span></b></span><span class="mmeta"><span class="mprice">22</span></span></div><p data-l="en">Penne with prosciutto in a creamy tomato-vodka sauce.</p><p data-l="es">Con prosciutto en salsa cremosa de tomate y vodka.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Potato Gnocchi</span><span data-l="es">Ñoquis de papa</span></b> <abbr class="mtag" title="Vegetarian">V</abbr></span><span class="mmeta"><span class="mprice">21</span></span></div><p data-l="en">Potato gnocchi with basil-walnut pesto and Parmesan.</p><p data-l="es">Con pesto de albahaca y nueces, y parmesano.</p></li>
+<li><div class="mname"><span class="mtitle"><b>Spaghetti</b> <abbr class="mtag" title="Vegetarian option">VO</abbr></span><span class="mmeta"><span class="mprice">19</span></span></div><p data-l="en">Pomodoro, Bolognese, or butter.</p><p data-l="es">Pomodoro, bolognesa o manteca.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Shrimp Scampi</span><span data-l="es">Langostinos scampi</span></b></span><span class="mmeta"><span class="mprice">25</span></span></div><p data-l="en">Shrimp sautéed with garlic, butter, white wine, and parsley, over pasta.</p><p data-l="es">Langostinos salteados con ajo, manteca, vino blanco y perejil, sobre pasta.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Side of Pasta</span><span data-l="es">Porción de pasta</span></b></span><span class="mmeta"><span class="mprice">8</span></span></div><p data-l="en">A smaller portion with your choice of sauce.</p><p data-l="es">Porción chica con la salsa que elijas.</p></li>
 </ul>
 </div>
 </div>
 <div class="mpanel" role="tabpanel" id="mp-milanesas" aria-labelledby="mt-milanesas">
-<h3 class="mpanel-title"><span>Milanesas</span></h3>
+<h3 class="mpanel-title">Milanesas</h3>
 <div class="mgroup">
 <ul class="mlist">
-<li><div class="mname"><b>Napolitana</b></div><p data-l="en">Breaded beef or chicken cutlet with pomodoro, ham, and mozzarella.</p><p data-l="es">Milanesa de carne o pollo con pomodoro, jamón y mozzarella.</p></li>
-<li><div class="mname"><b><span data-l="en">A Caballo</span><span data-l="es">A caballo</span></b></div><p data-l="en">Breaded beef or chicken cutlet topped with two fried eggs.</p><p data-l="es">Milanesa de carne o pollo con dos huevos fritos.</p></li>
-<li><div class="mname"><b>Diavola</b></div><p data-l="en">Breaded beef or chicken cutlet with spicy pomodoro and mozzarella.</p><p data-l="es">Milanesa de carne o pollo con pomodoro picante y mozzarella.</p></li>
-<li><div class="mname"><b>Herencia</b></div><p data-l="en">Breaded beef or chicken cutlet with cheddar and caramelized onions.</p><p data-l="es">Milanesa de carne o pollo con cheddar y cebolla caramelizada.</p></li>
+<li><div class="mname"><span class="mtitle"><b>Napolitana</b></span><span class="mmeta"><span class="mprice">28</span></span></div><p data-l="en">Breaded beef or chicken cutlet with pomodoro, ham, and mozzarella.</p><p data-l="es">De carne o pollo, con pomodoro, jamón y mozzarella.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">A Caballo</span><span data-l="es">A caballo</span></b></span><span class="mmeta"><span class="mprice">27</span></span></div><p data-l="en">Breaded beef or chicken cutlet topped with two fried eggs.</p><p data-l="es">De carne o pollo, con dos huevos fritos.</p></li>
+<li><div class="mname"><span class="mtitle"><b>Diavola</b></span><span class="mmeta"><span class="mprice">28</span></span></div><p data-l="en">Breaded beef or chicken cutlet with spicy pomodoro and mozzarella.</p><p data-l="es">De carne o pollo, con pomodoro picante y mozzarella.</p></li>
+<li><div class="mname"><span class="mtitle"><b>Herencia</b></span><span class="mmeta"><span class="mprice">29</span></span></div><p data-l="en">Breaded beef or chicken cutlet with cheddar and caramelized onions.</p><p data-l="es">De carne o pollo, con cheddar y cebolla caramelizada.</p></li>
 </ul>
-<p class="mnote"><span data-l="en">Served with one side of your choice.</span><span data-l="es">Con una guarnición a elección.</span></p>
+<p class="mnote"><span data-l="en">Served with one side of your choice.</span><span data-l="es">Vienen con una guarnición a elección.</span></p>
 </div>
 </div>
 <div class="mpanel" role="tabpanel" id="mp-sandwiches" aria-labelledby="mt-sandwiches">
-<h3 class="mpanel-title"><span><span data-l="en">Sandwiches</span><span data-l="es">Sándwiches</span></span></h3>
+<h3 class="mpanel-title"><span data-l="en">Sandwiches</span><span data-l="es">Sándwiches</span></h3>
 <div class="mgroup">
 <ul class="mlist">
-<li><div class="mname"><b>Choripán</b></div><p data-l="en">Argentine chorizo, toasted bread, and chimichurri.</p><p data-l="es">Chorizo argentino en pan tostado con chimichurri.</p></li>
-<li><div class="mname"><b><span data-l="en">Milanesa Sandwich</span><span data-l="es">Sándwich de milanesa</span></b></div><p data-l="en">Breaded beef cutlet with ham, cheese, lettuce, tomato, and mayonnaise.</p><p data-l="es">Milanesa de carne con jamón, queso, lechuga, tomate y mayonesa.</p></li>
-<li><div class="mname"><b><span data-l="en">Grilled Chicken Sandwich</span><span data-l="es">Sándwich de pollo grillado</span></b></div><p data-l="en">Grilled chicken breast with lettuce, tomato, and house-made aioli.</p><p data-l="es">Pechuga grillada con lechuga, tomate y alioli casero.</p></li>
-<li><div class="mname"><b><span data-l="en">Country Sandwich</span><span data-l="es">Sándwich de campo</span></b></div><p data-l="en">Prosciutto, arugula, sun-dried tomatoes, and extra-virgin olive oil.</p><p data-l="es">Prosciutto, rúcula, tomates secos y aceite de oliva extra virgen.</p></li>
-<li><div class="mname"><b>Churrasquito</b></div><p data-l="en">Grilled beef with ham, cheese, and chimichurri on toasted bread.</p><p data-l="es">Carne a la parrilla con jamón, queso y chimichurri en pan tostado.</p></li>
+<li><div class="mname"><span class="mtitle"><b>Choripán</b></span><span class="mmeta"><span class="mprice">16</span></span></div><p data-l="en">Argentine chorizo on toasted bread with chimichurri.</p><p data-l="es">Chorizo argentino en pan tostado con chimichurri.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Milanesa Sandwich</span><span data-l="es">Sándwich de milanesa</span></b></span><span class="mmeta"><span class="mprice">19</span></span></div><p data-l="en">Breaded beef cutlet with ham, cheese, lettuce, tomato, and mayonnaise.</p><p data-l="es">Milanesa de carne con jamón, queso, lechuga, tomate y mayonesa.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Grilled Chicken Sandwich</span><span data-l="es">Sándwich de pollo</span></b></span><span class="mmeta"><span class="mprice">17</span></span></div><p data-l="en">Grilled chicken breast with lettuce, tomato, and house aioli.</p><p data-l="es">Pechuga grillada con lechuga, tomate y alioli casero.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Country Sandwich</span><span data-l="es">Sándwich de campo</span></b></span><span class="mmeta"><span class="mprice">18</span></span></div><p data-l="en">Prosciutto, arugula, sun-dried tomatoes, and extra-virgin olive oil.</p><p data-l="es">Prosciutto, rúcula, tomates secos y aceite de oliva extra virgen.</p></li>
+<li><div class="mname"><span class="mtitle"><b>Churrasquito</b></span><span class="mmeta"><span class="mprice">21</span></span></div><p data-l="en">Grilled rump steak with ham, cheese, and chimichurri on toasted bread.</p><p data-l="es">Churrasco de cuadril con jamón, queso y chimichurri en pan tostado.</p></li>
 </ul>
 </div>
 </div>
 <div class="mpanel" role="tabpanel" id="mp-sides" aria-labelledby="mt-sides">
-<h3 class="mpanel-title"><span><span data-l="en">Sides &amp; kids</span><span data-l="es">Guarniciones y niños</span></span></h3>
-<div class="mgroup">
-<h4><span data-l="en">Sides</span><span data-l="es">Guarniciones</span></h4>
+<h3 class="mpanel-title"><span data-l="en">Sides &amp; kids</span><span data-l="es">Guarniciones y niños</span></h3>
+<div class="mgroup"><h4><span data-l="en">Sides</span><span data-l="es">Guarniciones</span></h4>
 <ul class="mlist mlist-compact">
-<li><div class="mname"><b><span data-l="en">French Fries</span><span data-l="es">Papas fritas</span></b></div></li>
-<li><div class="mname"><b><span data-l="en">Truffle Parmesan Fries</span><span data-l="es">Papas fritas con trufa y parmesano</span></b></div></li>
-<li><div class="mname"><b><span data-l="en">Side of Pasta</span><span data-l="es">Porción de pasta</span></b></div></li>
-<li><div class="mname"><b><span data-l="en">Creamy Mashed Potatoes</span><span data-l="es">Puré de papas</span></b></div></li>
-<li><div class="mname"><b><span data-l="en">Mixed Green Salad</span><span data-l="es">Ensalada de verdes</span></b></div></li>
-<li><div class="mname"><b><span data-l="en">Caesar Salad</span><span data-l="es">Ensalada César</span></b></div></li>
-<li><div class="mname"><b><span data-l="en">Grilled Broccoli</span><span data-l="es">Brócoli grillado</span></b></div></li>
-<li><div class="mname"><b><span data-l="en">Grilled Asparagus</span><span data-l="es">Espárragos grillados</span></b></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">French Fries</span><span data-l="es">Papas fritas</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free available">GFA</abbr></span><span class="mmeta"><span class="mprice">7</span></span></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Truffle Parmesan Fries</span><span data-l="es">Papas con trufa y parmesano</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free available">GFA</abbr></span><span class="mmeta"><span class="mprice">9</span></span></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Side of Pasta</span><span data-l="es">Porción de pasta</span></b> <abbr class="mtag" title="Vegetarian option">VO</abbr></span><span class="mmeta"><span class="mprice">8</span></span></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Creamy Mashed Potatoes</span><span data-l="es">Puré cremoso</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">7</span></span></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Mixed Green Salad</span><span data-l="es">Ensalada verde</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">7</span></span></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Caesar Salad</span><span data-l="es">Ensalada César</span></b> <abbr class="mtag" title="Gluten-free available">GFA</abbr></span><span class="mmeta"><span class="mprice">8</span></span></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Grilled Broccoli</span><span data-l="es">Brócoli grillado</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">9</span></span></div></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Grilled Asparagus</span><span data-l="es">Espárragos grillados</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">10</span></span></div></li>
 </ul>
 </div>
-<div class="mgroup">
-<h4><span data-l="en">Kids menu · 12 &amp; under</span><span data-l="es">Menú infantil · hasta 12 años</span></h4>
+<div class="mgroup"><h4><span data-l="en">Kids menu · 12 &amp; under</span><span data-l="es">Menú infantil · hasta 12 años</span></h4>
 <ul class="mlist">
-<li><div class="mname"><b><span data-l="en">Kids Spaghetti</span><span data-l="es">Spaghetti infantil</span></b></div><p data-l="en">Pomodoro sauce or butter.</p><p data-l="es">Con pomodoro o manteca.</p></li>
-<li><div class="mname"><b><span data-l="en">Kids Milanesa</span><span data-l="es">Milanesa infantil</span></b></div><p data-l="en">A smaller beef or chicken cutlet served with French fries or mashed potatoes.</p><p data-l="es">Milanesa chica de carne o pollo con papas fritas o puré.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Kids Spaghetti</span><span data-l="es">Spaghetti para chicos</span></b></span><span class="mmeta"><span class="mprice">10</span></span></div><p data-l="en">Pomodoro sauce or butter.</p><p data-l="es">Con pomodoro o manteca.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Kids Milanesa</span><span data-l="es">Milanesa para chicos</span></b></span><span class="mmeta"><span class="mprice">14</span></span></div><p data-l="en">A smaller beef or chicken cutlet with French fries or mashed potatoes.</p><p data-l="es">Milanesa chica de carne o pollo con papas fritas o puré.</p></li>
 </ul>
 </div>
 </div>
 <div class="mpanel" role="tabpanel" id="mp-desserts" aria-labelledby="mt-desserts">
-<h3 class="mpanel-title"><span><span data-l="en">Desserts</span><span data-l="es">Postres</span></span></h3>
+<h3 class="mpanel-title"><span data-l="en">Desserts</span><span data-l="es">Postres</span></h3>
 <div class="mgroup">
 <ul class="mlist">
-<li><div class="mname"><b><span data-l="en">Chocolate Lava Cake</span><span data-l="es">Volcán de chocolate</span></b></div><p data-l="en">Warm chocolate cake with a molten center and vanilla ice cream.</p><p data-l="es">Torta tibia de chocolate con centro fundido y helado de vainilla.</p></li>
-<li><div class="mname"><b><span data-l="en">Dulce de Leche Crepes</span><span data-l="es">Panqueques con dulce de leche</span></b></div><p data-l="en">Warm crepes filled with dulce de leche and finished with caramelized sugar.</p><p data-l="es">Panqueques tibios rellenos de dulce de leche, con azúcar caramelizada.</p></li>
-<li><div class="mname"><b><span data-l="en">Homemade Flan</span><span data-l="es">Flan casero</span></b></div><p data-l="en">Traditional caramel flan served with dulce de leche or whipped cream.</p><p data-l="es">Flan casero de caramelo con dulce de leche o crema.</p></li>
-<li><div class="mname"><b><span data-l="en">Crème Brûlée</span><span data-l="es">Crème brûlée</span></b></div><p data-l="en">Vanilla custard with a crisp caramelized sugar crust.</p><p data-l="es">Crema de vainilla con costra crocante de azúcar caramelizada.</p></li>
-<li><div class="mname"><b><span data-l="en">Ice Cream</span><span data-l="es">Helado</span></b></div><p data-l="en">A choice of available flavors, served by the scoop.</p><p data-l="es">Sabores del día, por bocha.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Chocolate Lava Cake</span><span data-l="es">Volcán de chocolate</span></b></span><span class="mmeta"><span class="mprice">14</span></span></div><p data-l="en">Warm chocolate cake with a molten center and vanilla ice cream.</p><p data-l="es">Torta tibia de chocolate con centro fundido y helado de vainilla.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Dulce de Leche Crepes</span><span data-l="es">Panqueques con dulce de leche</span></b> <abbr class="mtag" title="Vegetarian">V</abbr></span><span class="mmeta"><span class="mprice">14</span></span></div><p data-l="en">Warm crepes filled with dulce de leche, with vanilla ice cream and caramelized sugar.</p><p data-l="es">Panqueques tibios con dulce de leche, helado de vainilla y azúcar caramelizada.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Homemade Flan</span><span data-l="es">Flan casero</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">12</span></span></div><p data-l="en">Traditional caramel flan with dulce de leche or whipped cream.</p><p data-l="es">Flan casero con dulce de leche o crema.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Crème Brûlée</span><span data-l="es">Crème brûlée</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free">GF</abbr></span><span class="mmeta"><span class="mprice">13</span></span></div><p data-l="en">Vanilla custard with a crisp caramelized sugar crust.</p><p data-l="es">Crema de vainilla con costra crocante de azúcar caramelizada.</p></li>
+<li><div class="mname"><span class="mtitle"><b><span data-l="en">Ice Cream</span><span data-l="es">Helado</span></b> <abbr class="mtag" title="Vegetarian">V</abbr> <abbr class="mtag" title="Gluten-free available">GFA</abbr></span><span class="mmeta"><span class="mprice">8</span></span></div><p data-l="en">Flavors of the day, by the scoop.</p><p data-l="es">Sabores del día, por bocha.</p></li>
 </ul>
 </div>
 </div>
+<div class="mpanel" role="tabpanel" id="mp-wine" aria-labelledby="mt-wine">
+<h3 class="mpanel-title"><span data-l="en">Wine list</span><span data-l="es">Vinos</span></h3>
+<div class="wgrid"><div>
+<div class="mgroup"><h4>Malbec</h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col"><span data-l="en">Glass</span><span data-l="es">Copa</span></th><th scope="col"><span data-l="en">Bottle</span><span data-l="es">Botella</span></th></tr></thead><tbody>
+<tr><td><b>Trumpeter</b><span>Mendoza, Argentina</span></td><td>$12</td><td>$40</td></tr>
+<tr><td><b>Las Perdices Reserva</b><span>Mendoza, Argentina</span></td><td>$16</td><td>$56</td></tr>
+<tr><td><b>Los Haroldos Gran</b><span>Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$78</td></tr>
+<tr><td><b>Hermandad</b><span>Valle de Uco, Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$86</td></tr>
+<tr><td><b>Tomero Cuartel 41</b><span>Los Árboles, Valle de Uco, Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$140</td></tr>
+<tr><td><b>Rutini Single Vineyard</b><span>Valle de Uco, Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$165</td></tr>
+</tbody></table></div>
+<div class="mgroup"><h4>Cabernet Sauvignon</h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col"><span data-l="en">Glass</span><span data-l="es">Copa</span></th><th scope="col"><span data-l="en">Bottle</span><span data-l="es">Botella</span></th></tr></thead><tbody>
+<tr><td><b>Trumpeter</b><span>Mendoza, Argentina</span></td><td>$12</td><td>$40</td></tr>
+<tr><td><b>Rutini Encuentro</b><span>Mendoza, Argentina</span></td><td>$16</td><td>$56</td></tr>
+<tr><td><b>Las Perdices Reserva</b><span>Mendoza, Argentina</span></td><td>$18</td><td>$63</td></tr>
+<tr><td><b>Rutini Single Vineyard</b><span>Valle de Uco, Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$165</td></tr>
+</tbody></table></div>
+<div class="mgroup"><h4>Cabernet Franc</h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col"><span data-l="en">Glass</span><span data-l="es">Copa</span></th><th scope="col"><span data-l="en">Bottle</span><span data-l="es">Botella</span></th></tr></thead><tbody>
+<tr><td><b>Los Haroldos Reserva</b><span>Mendoza, Argentina</span></td><td>$14</td><td>$50</td></tr>
+<tr><td><b>Monteviejo Petite Fleur</b><span>Valle de Uco, Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$80</td></tr>
+<tr><td><b>Rutini Single Vineyard</b><span>Valle de Uco, Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$165</td></tr>
+</tbody></table></div>
+<div class="mgroup"><h4><span data-l="en">Red blends</span><span data-l="es">Blends tintos</span></h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col"><span data-l="en">Glass</span><span data-l="es">Copa</span></th><th scope="col"><span data-l="en">Bottle</span><span data-l="es">Botella</span></th></tr></thead><tbody>
+<tr><td><b>Rutini Cabernet Sauvignon-Malbec</b><span>Valle de Uco, Mendoza, Argentina</span></td><td>$17</td><td>$70</td></tr>
+<tr><td><b>Dominio Rutini Cabernet Franc-Malbec</b><span>Valle de Uco, Mendoza, Argentina</span></td><td>$17</td><td>$70</td></tr>
+</tbody></table></div>
+<div class="mgroup"><h4>Merlot</h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col"><span data-l="en">Glass</span><span data-l="es">Copa</span></th><th scope="col"><span data-l="en">Bottle</span><span data-l="es">Botella</span></th></tr></thead><tbody>
+<tr><td><b>Trumpeter</b><span>Mendoza, Argentina</span></td><td>$12</td><td>$40</td></tr>
+<tr><td><b>Humberto Canale Estate</b><span>Río Negro, Patagonia, Argentina</span></td><td>$16</td><td>$56</td></tr>
+<tr><td><b>Rutini Colección</b><span>Valle de Uco, Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$80</td></tr>
+</tbody></table></div>
+</div><div>
+<div class="mgroup"><h4>Pinot Noir</h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col"><span data-l="en">Glass</span><span data-l="es">Copa</span></th><th scope="col"><span data-l="en">Bottle</span><span data-l="es">Botella</span></th></tr></thead><tbody>
+<tr><td><b>Trumpeter</b><span>Mendoza, Argentina</span></td><td>$12</td><td>$40</td></tr>
+<tr><td><b>Hermandad Winemaker Series</b><span>Valle de Uco, Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$80</td></tr>
+<tr><td><b>Cubanisimo Estate</b><span>Willamette Valley, Oregon, USA</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$110</td></tr>
+</tbody></table></div>
+<div class="mgroup"><h4><span data-l="en">Rosé</span><span data-l="es">Rosado</span></h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col"><span data-l="en">Glass</span><span data-l="es">Copa</span></th><th scope="col"><span data-l="en">Bottle</span><span data-l="es">Botella</span></th></tr></thead><tbody>
+<tr><td><b>Trumpeter</b><span>Mendoza, Argentina</span></td><td>$12</td><td>$40</td></tr>
+<tr><td><b>Tomero</b><span>Mendoza, Argentina</span></td><td>$16</td><td>$56</td></tr>
+</tbody></table></div>
+<div class="mgroup"><h4>Chardonnay</h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col"><span data-l="en">Glass</span><span data-l="es">Copa</span></th><th scope="col"><span data-l="en">Bottle</span><span data-l="es">Botella</span></th></tr></thead><tbody>
+<tr><td><b>Tomero</b><span>Mendoza, Argentina</span></td><td>$12</td><td>$40</td></tr>
+<tr><td><b>Monteviejo Petite Fleur</b><span>Valle de Uco, Mendoza, Argentina</span></td><td>$16</td><td>$56</td></tr>
+<tr><td><b>Rutini Colección</b><span>Valle de Uco, Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$70</td></tr>
+</tbody></table></div>
+<div class="mgroup"><h4>Sauvignon Blanc</h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col"><span data-l="en">Glass</span><span data-l="es">Copa</span></th><th scope="col"><span data-l="en">Bottle</span><span data-l="es">Botella</span></th></tr></thead><tbody>
+<tr><td><b>Las Perdices</b><span>Mendoza, Argentina</span></td><td>$12</td><td>$40</td></tr>
+<tr><td><b>Humberto Canale Estate</b><span>Río Negro, Patagonia, Argentina</span></td><td>$16</td><td>$56</td></tr>
+<tr><td><b>Rutini Colección</b><span>Valle de Uco, Mendoza, Argentina</span></td><td><span class="sr-only"><span data-l="en">Bottle only</span><span data-l="es">Solo botella</span></span><span aria-hidden="true">—</span></td><td>$70</td></tr>
+</tbody></table></div>
+<div class="mgroup"><h4>Pinot Grigio</h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col"><span data-l="en">Glass</span><span data-l="es">Copa</span></th><th scope="col"><span data-l="en">Bottle</span><span data-l="es">Botella</span></th></tr></thead><tbody>
+<tr><td><b>De La Natura</b><span>Veneto, Italy</span></td><td>$12</td><td>$40</td></tr>
+</tbody></table></div>
+<div class="mgroup"><h4><span data-l="en">Sparkling</span><span data-l="es">Espumantes</span></h4>
+<table class="wtable"><thead><tr><th scope="col"><span class="sr-only"><span data-l="en">Wine</span><span data-l="es">Vino</span></span></th><th scope="col">187 ml</th><th scope="col">750 ml</th></tr></thead><tbody>
+<tr><td><b>Prosecco De La Natura</b><span>Italy</span></td><td>$12</td><td>$50</td></tr>
+</tbody></table></div>
+</div></div>
+<p class="mnote"><span data-l="en">You must be 21 years of age or older to consume alcoholic beverages. Valid ID may be required.</span><span data-l="es">Para consumir bebidas alcohólicas tenés que tener 21 años o más. Podemos pedirte identificación.</span></p>
+</div>
+  </div>
+  <div class="mfine">
+    <p><span data-l="en"><b>V</b> Vegetarian · <b>VO</b> Vegetarian option · <b>GF</b> Gluten-free · <b>GFA</b> Gluten-free available</span><span data-l="es"><b>V</b> Vegetariano · <b>VO</b> Opción vegetariana · <b>GF</b> Sin gluten · <b>GFA</b> Sin gluten a pedido</span></p>
+    <p><span data-l="en">* Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness, especially if you have certain medical conditions.</span><span data-l="es">* Consumir carnes, aves, pescados, mariscos o huevos crudos o poco cocidos puede aumentar el riesgo de enfermedades transmitidas por alimentos, especialmente si tenés ciertas condiciones médicas.</span></p>
+    <p><span data-l="en"><b>Allergies:</b> please tell your server before ordering. Our kitchen handles milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy, and sesame. Cross-contact may occur, and GFA items require modification.</span><span data-l="es"><b>Alergias:</b> avisale a tu mozo antes de pedir. En la cocina se manipulan leche, huevo, pescado, mariscos, frutos secos, maní, trigo, soja y sésamo. Puede haber contacto cruzado, y los platos GFA requieren modificación.</span></p>
   </div>
   <div class="menu-foot">
     <span data-l="en">Have an allergy? Let us know when you book and we'll take care of it.</span>
@@ -686,18 +776,6 @@ html.is-open [data-phase="pre"],html:not(.is-open) [data-phase="post"]{display:n
   var saved=null; try{saved=localStorage.getItem('herencia-lang')}catch(e){}
   setLang(saved||((navigator.language||'').toLowerCase().indexOf('es')===0?'es':'en'));
 
-  // Countdown to Nov 30 2026, 11 AM Eastern (opening hour)
-  var target=Date.UTC(2026,10,30,16,0,0);
-  function pad(n){return String(n).padStart(2,'0')}
-  function tick(){
-    var ms=target-Date.now(), box=document.getElementById('countdown');
-    if(ms<=0){box.innerHTML='<div style="padding:14px 22px"><b style="font-size:22px"><span data-l="en">We\'re open</span><span data-l="es">Ya abrimos</span></b></div>';return}
-    document.getElementById('cd-d').textContent=Math.floor(ms/864e5);
-    document.getElementById('cd-h').textContent=pad(Math.floor(ms/36e5)%24);
-    document.getElementById('cd-m').textContent=pad(Math.floor(ms/6e4)%60);
-    setTimeout(tick,30000);
-  }
-  tick();
 
   try{
     var wd=new Date().toLocaleString('en-US',{timeZone:'America/New_York',weekday:'short'});
@@ -729,7 +807,7 @@ html.is-open [data-phase="pre"],html:not(.is-open) [data-phase="post"]{display:n
     if(on){panel.scrollIntoView({behavior:'smooth',block:'start'}); setTimeout(function(){$('ev-type').focus({preventScroll:true})},400);}
   });
   var d=new Date(), today=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-  $('ev-date').min=today<'2026-11-30'?'2026-11-30':today;
+  $('ev-date').min=today;
   // Occasion labels follow the EN/ES toggle
   function lab(){[].forEach.call($('ev-type').options,function(o){if(!o.dataset.es)o.dataset.es=o.textContent;o.textContent=es()?o.dataset.es:o.dataset.en;});}
   lab(); new MutationObserver(lab).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
