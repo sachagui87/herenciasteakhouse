@@ -3,10 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Herencia Argentina Steakhouse</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Argentine steakhouse in Coral Springs, Florida. Parrilla, empanadas and Argentine wine. Reopening November 30 under new ownership.">
+<title>Herencia Argentina Steakhouse | Argentine Parrilla in Coral Springs, FL</title>
+<meta name="description" content="Argentine steakhouse in Coral Springs, FL. Steaks over the parrilla, empanadas, provoleta, homemade pastas and Malbec. Open every day 11 AM–11 PM. Book online.">
+<link rel="canonical" href="https://herenciasteakhouse.com/">
+<meta name="theme-color" content="#0b2624">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Herencia Argentina Steakhouse">
+<meta property="og:title" content="Herencia Argentina Steakhouse · Coral Springs, FL">
+<meta property="og:description" content="Argentine parrilla, empanadas and Malbec in Coral Springs. Open every day, 11 AM–11 PM.">
+<meta property="og:url" content="https://herenciasteakhouse.com/">
+<meta property="og:image" content="https://herenciasteakhouse.com/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>/* Switches reopening copy to "now open" at 11 AM ET, Nov 30 2026 */if(Date.now()>=Date.UTC(2026,10,30,16))document.documentElement.classList.add('is-open')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Herencia Argentina Steakhouse","url":"https://herenciasteakhouse.com/","image":"https://herenciasteakhouse.com/img/hero.jpg","telephone":"+1-954-573-9212","email":"info@herenciasteakhouse.com","address":{"@type":"PostalAddress","streetAddress":"4372 N State Rd 7","addressLocality":"Coral Springs","addressRegion":"FL","postalCode":"33073","addressCountry":"US"},"servesCuisine":["Argentine","Steakhouse"],"acceptsReservations":true,"menu":"https://herenciasteakhouse.com/#menu","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"23:00"}],"sameAs":["https://www.instagram.com/herenciasteak/","https://www.facebook.com/profile.php?id=61596795687360"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Figtree:wght@400;500;600&display=swap">
 <style>
 /* Layout: the dining room as a page — teal-green walls, wood-slat bands, gold lettering; photos carry the warmth */
@@ -43,13 +54,14 @@ header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backgroun
 .nav ul a:hover{color:var(--ink)}
 .nav-right{display:flex;align-items:center;gap:12px}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
-.lang button{background:none;border:0;color:var(--muted);font:600 11px/1 var(--body);letter-spacing:.1em;padding:8px 10px;cursor:pointer}
+.lang button{background:none;border:0;color:var(--muted);font:600 11px/1 var(--body);letter-spacing:.1em;padding:8px 12px;min-height:34px;cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--ink);color:var(--green-deep)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font:600 14px/1 var(--body);letter-spacing:.04em;padding:14px 22px;border-radius:2px;border:1px solid var(--gold);transition:background .2s,color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font:600 14px/1 var(--body);letter-spacing:.04em;padding:14px 22px;border-radius:2px;border:1px solid var(--gold);transition:background .2s,color .2s,border-color .2s,transform .1s}
 .btn-solid{background:var(--gold);color:var(--green-deep)}
 .btn-solid:hover{background:#dcbf85}
 .btn-ghost{color:var(--ink);border-color:rgba(243,239,230,.4)}
-.btn-ghost:hover{border-color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink);background:rgba(243,239,230,.06)}
+.btn:active{transform:translateY(1px)}
 .nav .btn{padding:10px 16px;font-size:13px}
 
 /* Hero over the flames */
@@ -194,19 +206,45 @@ html[lang="es"] [data-l="en"]{display:none}
 .res-ot iframe{max-width:100%}
 .res-ot-note{color:var(--muted);font-size:13px;text-align:center}
 .res-ot-note a{color:var(--gold)}
+
+/* Audit 2026-11: skip link, opening-day copy switch, mobile nav + action bar */
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--gold);color:var(--green-deep);padding:10px 14px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+html.is-open [data-phase="pre"],html:not(.is-open) [data-phase="post"]{display:none!important}
+.nav ul a{transition:color .2s}
+.nav ul a:focus-visible{color:var(--ink)}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:999px;width:42px;height:36px;color:var(--ink);cursor:pointer;align-items:center;justify-content:center;padding:0}
+.nav-toggle svg{width:18px;height:18px}
+.mbar{display:none}
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex}
+  .nav ul{position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--green-deep);border-bottom:1px solid var(--line);padding:4px max(20px,env(safe-area-inset-left,0px)) 12px}
+  .nav.open ul{display:flex}
+  .nav ul a{display:block;padding:14px 0;font-size:16px;color:var(--ink);border-bottom:1px solid var(--line)}
+  .nav ul li:last-child a{border-bottom:0}
+}
+@media (max-width:560px){
+  .nav-right{gap:8px}
+  .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,38,36,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);transition:transform .25s}
+  .mbar .btn{flex:1;padding:13px 10px}
+  .mbar.hide{transform:translateY(110%)}
+  footer{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
+}
+@media (max-width:380px){.nav .mark small{display:none}}
 @media (max-width:640px){.res-card{padding:20px}.res-row3,.res-row3.res-eq{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<a class="skip" href="#top"><span data-l="en">Skip to content</span><span data-l="es">Ir al contenido</span></a>
 
 <div class="notice"><div class="wrap">
-  <span data-l="en">New ownership · Grand reopening Monday, November 30 · 11 AM</span>
-  <span data-l="es">Nuevos dueños · Gran reapertura el lunes 30 de noviembre · 11 h</span>
+  <span data-phase="pre"><span data-l="en">New ownership · Grand reopening Monday, November 30 · 11 AM</span><span data-l="es">Nuevos dueños · Gran reapertura el lunes 30 de noviembre · 11 h</span></span>
+  <span data-phase="post"><span data-l="en">Now open under new ownership · Every day, 11 AM – 11 PM</span><span data-l="es">Abiertos con nuevos dueños · Todos los días de 11 a 23 h</span></span>
 </div></div>
 
 <header class="nav"><div class="wrap">
-  <a class="mark" href="#top">HERENCIA<small>ARGENTINA · STEAKHOUSE</small></a>
-  <ul>
+  <a class="mark" href="#top" aria-label="Herencia Argentina Steakhouse, home">HERENCIA<small> ARGENTINA · STEAKHOUSE</small></a>
+  <ul id="nav-links">
     <li><a href="#story"><span data-l="en">Our story</span><span data-l="es">Historia</span></a></li>
     <li><a href="#menu"><span data-l="en">Menu</span><span data-l="es">Menú</span></a></li>
     <li><a href="#room"><span data-l="en">The room</span><span data-l="es">El salón</span></a></li>
@@ -215,10 +253,11 @@ html[lang="es"] [data-l="en"]{display:none}
   </ul>
   <div class="nav-right">
     <div class="lang" role="group" aria-label="Language">
-      <button id="lang-en" type="button" aria-pressed="true">EN</button>
-      <button id="lang-es" type="button" aria-pressed="false">ES</button>
+      <button id="lang-en" type="button" aria-pressed="true" lang="en" aria-label="English">EN</button>
+      <button id="lang-es" type="button" aria-pressed="false" lang="es" aria-label="Español">ES</button>
     </div>
     <a class="btn btn-solid" href="#reserve"><span data-l="en">Reserve</span><span data-l="es">Reservar</span></a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </div></header>
 
@@ -226,18 +265,22 @@ html[lang="es"] [data-l="en"]{display:none}
 <div class="hero">
   <img src="img/hero.jpg" alt="Steaks over open flames on the parrilla" fetchpriority="high">
   <div class="wrap">
-    <h1>HERENCIA<span class="sub">ARGENTINA</span><span class="rule">STEAKHOUSE</span></h1>
-    <p class="lede">
-      <span data-l="en">The Argentine parrilla of Coral Springs, lit again. A new chapter begins November 30.</span>
+    <h1>HERENCIA<span class="sub"> ARGENTINA</span><span class="rule"> STEAKHOUSE</span></h1>
+    <p class="lede" data-phase="pre">
+      <span data-l="en">The Argentine parrilla of Coral Springs is lit again. A new chapter begins November 30.</span>
       <span data-l="es">La parrilla argentina de Coral Springs vuelve a encenderse. Un nuevo capítulo empieza el 30 de noviembre.</span>
     </p>
-    <div class="countdown" id="countdown" aria-live="polite">
+    <p class="lede" data-phase="post">
+      <span data-l="en">The Argentine parrilla of Coral Springs is lit again. Steaks over open fire, every day from 11 AM.</span>
+      <span data-l="es">La parrilla argentina de Coral Springs volvió a encenderse. Cortes a las brasas, todos los días desde las 11.</span>
+    </p>
+    <div class="countdown" id="countdown" role="timer" aria-label="Time until reopening" data-phase="pre">
       <div><b id="cd-d">14</b><small data-l="en">Days</small><small data-l="es">Días</small></div>
       <div><b id="cd-h">00</b><small data-l="en">Hours</small><small data-l="es">Horas</small></div>
       <div><b id="cd-m">00</b><small data-l="en">Min</small><small data-l="es">Min</small></div>
     </div>
     <div class="cta-row">
-      <a class="btn btn-solid" href="#reserve"><span data-l="en">Book opening night</span><span data-l="es">Reservá la reapertura</span></a>
+      <a class="btn btn-solid" href="#reserve"><span data-phase="pre"><span data-l="en">Book opening night</span><span data-l="es">Reservá la reapertura</span></span><span data-phase="post"><span data-l="en">Book a table</span><span data-l="es">Reservá tu mesa</span></span></a>
       <a class="btn btn-ghost" href="#menu"><span data-l="en">View the menu</span><span data-l="es">Ver el menú</span></a>
     </div>
   </div>
@@ -259,7 +302,7 @@ html[lang="es"] [data-l="en"]{display:none}
       l=l||((navigator.language||'').toLowerCase().indexOf('es')===0?'es':'en');
       var lang=l==='es'?'es-MX':'en-US';
       var s=document.createElement('script');
-      s.src='//www.opentable.com/widget/reservation/loader?rid=1549309&type='+type+'&theme='+type+'&color=1&dark=false&iframe=true&domain=com&lang='+lang+'&newtab=false&ot_source=Restaurant%20website&cfe=true';
+      s.src='https://www.opentable.com/widget/reservation/loader?rid=1549309&type='+type+'&theme='+type+'&color=1&dark=false&iframe=true&domain=com&lang='+lang+'&newtab=false&ot_source=Restaurant%20website&cfe=true';
       box.appendChild(s);
     })();
     </script>
@@ -268,15 +311,15 @@ html[lang="es"] [data-l="en"]{display:none}
 </div></section>
 
 <section id="story"><div class="wrap split">
-  <div class="photo"><img src="img/mural.jpg" alt="Mural of the pampas inside the restaurant: El sabor de la Argentina, para compartir en cada encuentro" loading="lazy"></div>
+  <div class="photo"><img src="img/mural.jpg" alt="Mural of the pampas inside the restaurant: El sabor de la Argentina, para compartir en cada encuentro" loading="lazy" decoding="async"></div>
   <div class="prose">
     <span class="eyebrow"><span data-l="en">Herencia means heritage</span><span data-l="es">Nuestra herencia</span></span>
     <h2 style="color:var(--ink)"><span data-l="en">Same fire. New hands at the grill.</span><span data-l="es">El mismo fuego. Nuevas manos en la parrilla.</span></h2>
     <p class="quote">El sabor de la Argentina, <em>para compartir en cada encuentro.</em></p>
     <p data-l="en">That line is painted on our wall, and it's still the idea. Herencia reopens under <strong>new ownership</strong>: an Argentine table where the asado takes its time, the empanadas come out of the kitchen hot, and the wine is Malbec.</p>
     <p data-l="es">Esa frase está en nuestra pared y sigue siendo la idea. Herencia reabre con <strong>nuevos dueños</strong>: una mesa argentina donde el asado se toma su tiempo, las empanadas salen calentitas de la cocina y el vino es Malbec.</p>
-    <p data-l="en">Come by on November 30, say hello, and tell us what you'd like to see on the table.</p>
-    <p data-l="es">Vení el 30 de noviembre, saludanos y contanos qué te gustaría encontrar en la mesa.</p>
+    <div data-phase="pre"><p data-l="en">Come by on November 30, say hello, and tell us what you'd like to see on the table.</p><p data-l="es">Vení el 30 de noviembre, saludanos y contanos qué te gustaría encontrar en la mesa.</p></div>
+    <div data-phase="post"><p data-l="en">Come by, say hello, and tell us what you'd like to see on the table.</p><p data-l="es">Vení, saludanos y contanos qué te gustaría encontrar en la mesa.</p></div>
   </div>
 </div></section>
 
@@ -287,19 +330,19 @@ html[lang="es"] [data-l="en"]{display:none}
   </div>
   <div class="menu-grid">
     <div class="dish">
-      <div class="photo"><img src="img/grill.jpg" alt="Salted skirt steak on the grill" loading="lazy"></div>
-      <span class="es">Entraña</span><h3 data-l="en">Skirt steak</h3><h3 data-l="es">Entraña</h3>
+      <div class="photo"><img src="img/grill.jpg" alt="Salted skirt steak on the grill" loading="lazy" decoding="async"></div>
+      <span class="es" data-l="en">Entraña</span><span class="es" data-l="es">El clásico argentino</span><h3 data-l="en">Skirt steak</h3><h3 data-l="es">Entraña</h3>
       <p data-l="en">Twelve ounces on a hot grill, with house-made chimichurri. The Argentine favorite.</p>
       <p data-l="es">Doce onzas a la parrilla bien caliente, con chimichurri casero. La favorita de los argentinos.</p>
     </div>
     <div class="dish">
-      <div class="photo"><img src="img/steak.jpg" alt="Grilled steak sliced to show a pink center" loading="lazy"></div>
-      <span class="es">Cortes a la parrilla</span><h3 data-l="en">Steaks</h3><h3 data-l="es">Cortes</h3>
+      <div class="photo"><img src="img/steak.jpg" alt="Grilled steak sliced to show a pink center" loading="lazy" decoding="async"></div>
+      <span class="es" data-l="en">Cortes a la parrilla</span><span class="es" data-l="es">A la parrilla</span><h3 data-l="en">Steaks</h3><h3 data-l="es">Cortes</h3>
       <p data-l="en">Ribeye, New York strip, filet mignon, picanha and asado de tira, cooked to order.</p>
       <p data-l="es">Ojo de bife, bife de chorizo, lomo, picanha y asado de tira, hechos al momento.</p>
     </div>
     <div class="dish">
-      <div class="photo"><img src="img/skewers.jpg" alt="Sliced steak with rosemary on picks, ready to share" loading="lazy"></div>
+      <div class="photo"><img src="img/skewers.jpg" alt="Sliced steak with rosemary on picks, ready to share" loading="lazy" decoding="async"></div>
       <span class="es">Para compartir</span><h3 data-l="en">Mixed grill for two</h3><h3 data-l="es">Parrillada para dos</h3>
       <p data-l="en">Beef cuts, chorizo, morcilla, sweetbreads and provoleta for the middle of the table.</p>
       <p data-l="es">Cortes, chorizo, morcilla, mollejas y provoleta para el centro de la mesa.</p>
@@ -448,11 +491,11 @@ html[lang="es"] [data-l="en"]{display:none}
     <h2><span data-l="en">Green velvet, wood and warm light</span><span data-l="es">Terciopelo verde, madera y luz cálida</span></h2>
   </div>
   <div class="gallery">
-    <div class="photo g1"><img src="img/dining.jpg" alt="Dining room with green velvet chairs and the Herencia Argentina sign on wood slats" loading="lazy"></div>
-    <div class="photo"><img src="img/logo.jpg" alt="Gold Herencia Argentina monogram on a wood wall" loading="lazy"></div>
-    <div class="photo"><img src="img/flag.jpg" alt="Argentine flag under a pendant bulb" loading="lazy"></div>
-    <div class="photo"><img src="img/interior.jpg" alt="Bar area and booths by the window" loading="lazy"></div>
-    <div class="photo"><img src="img/pendants.jpg" alt="Gold ring pendant lights over the sign" loading="lazy"></div>
+    <div class="photo g1"><img src="img/dining.jpg" alt="Dining room with green velvet chairs and the Herencia Argentina sign on wood slats" loading="lazy" decoding="async"></div>
+    <div class="photo"><img src="img/logo.jpg" alt="Gold Herencia Argentina monogram on a wood wall" loading="lazy" decoding="async"></div>
+    <div class="photo"><img src="img/flag.jpg" alt="Argentine flag under a pendant bulb" loading="lazy" decoding="async"></div>
+    <div class="photo"><img src="img/interior.jpg" alt="Bar area and booths by the window" loading="lazy" decoding="async"></div>
+    <div class="photo"><img src="img/pendants.jpg" alt="Gold ring pendant lights over the sign" loading="lazy" decoding="async"></div>
   </div>
 </div></section>
 
@@ -467,7 +510,7 @@ html[lang="es"] [data-l="en"]{display:none}
     </ul>
   </div>
   <div class="visit">
-    <div class="photo"><img src="img/storefront.jpg" alt="Herencia Argentina storefront with striped awning at 4372 N State Rd 7" loading="lazy"></div>
+    <div class="photo"><img src="img/storefront.jpg" alt="Herencia Argentina storefront with striped awning at 4372 N State Rd 7" loading="lazy" decoding="async"></div>
     <p class="addr">4372 N State Rd 7<br>Coral Springs, FL 33073</p>
     <div class="facts">
       <div><b><span data-l="en">Phone</span><span data-l="es">Teléfono</span></b> <a href="tel:+19545739212">(954) 573-9212</a></div>
@@ -485,7 +528,7 @@ html[lang="es"] [data-l="en"]{display:none}
 <section id="events"><div class="wrap">
   <div class="cards">
     <div class="card">
-      <div class="photo"><img src="img/serve.jpg" alt="Plate of sliced steak being carried to a table" loading="lazy"></div>
+      <div class="photo"><img src="img/serve.jpg" alt="Plate of sliced steak being carried to a table" loading="lazy" decoding="async"></div>
       <div class="card-body">
         <span class="eyebrow"><span data-l="en">Order in</span><span data-l="es">Pedí a domicilio</span></span>
         <h2 style="font-size:32px"><span data-l="en">Asado at home</span><span data-l="es">El asado en tu casa</span></h2>
@@ -498,7 +541,7 @@ html[lang="es"] [data-l="en"]{display:none}
       </div>
     </div>
     <div class="card">
-      <div class="photo"><img src="img/platter.jpg" alt="Guests picking sliced steak from a shared platter" loading="lazy"></div>
+      <div class="photo"><img src="img/platter.jpg" alt="Guests picking sliced steak from a shared platter" loading="lazy" decoding="async"></div>
       <div class="card-body">
         <span class="eyebrow"><span data-l="en">Private events</span><span data-l="es">Eventos privados</span></span>
         <h2 style="font-size:32px"><span data-l="en">Birthdays, dinners, celebrations</span><span data-l="es">Cumpleaños, cenas, celebraciones</span></h2>
@@ -536,7 +579,7 @@ html[lang="es"] [data-l="en"]{display:none}
         <small><span data-l="en">We'll reply by email within a day.</span><span data-l="es">Te respondemos por email en el día.</span></small>
         <button class="btn btn-solid" type="submit" id="ev-submit"><span data-l="en">Send request</span><span data-l="es">Enviar consulta</span></button>
       </div>
-      <p class="res-err" id="ev-err" hidden></p>
+      <p class="res-err" id="ev-err" role="alert" hidden></p>
     </form>
     <div class="res-msg" id="ev-ok" hidden>
       <h3><span data-l="en">Thank you!</span><span data-l="es">¡Gracias!</span></h3>
@@ -552,9 +595,11 @@ html[lang="es"] [data-l="en"]{display:none}
   #reviews .rv-stars{color:var(--gold);font-size:22px;letter-spacing:.2em}
   #reviews blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.8vw,30px);line-height:1.4;color:var(--ink)}
   #reviews figcaption{color:var(--muted);font-size:14px;letter-spacing:.08em}
-  #reviews .rv-dots{display:flex;gap:8px;justify-content:center;margin-top:28px}
-  #reviews .rv-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
-  #reviews .rv-dots button[aria-current="true"]{background:var(--gold)}
+  #reviews .rv-dots{display:flex;gap:2px;justify-content:center;margin-top:24px}
+  #reviews .rv-dots button{width:28px;height:28px;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center}
+  #reviews .rv-dots button::after{content:"";width:9px;height:9px;border-radius:50%;background:rgba(243,239,230,.3);transition:background .2s}
+  #reviews .rv-dots button:hover::after{background:var(--muted)}
+  #reviews .rv-dots button[aria-current="true"]::after{background:var(--gold)}
   html:not(.js-rv) #reviews .rv-slide{position:static;opacity:1;transform:none;margin-bottom:32px}
   html:not(.js-rv) #reviews .rv{display:block}
   @media (prefers-reduced-motion:reduce){#reviews .rv-slide{transition:none}}
@@ -563,15 +608,15 @@ html[lang="es"] [data-l="en"]{display:none}
     <span class="eyebrow"><span data-l="en">What our guests say</span><span data-l="es">Lo que dicen nuestros clientes</span></span>
     <h2><span data-l="en">Five stars on Google</span><span data-l="es">Cinco estrellas en Google</span></h2>
   </div>
-  <div class="rv" id="rv" aria-live="polite">
-      <figure class="rv-slide"><div class="rv-stars" aria-label="5 stars">★★★★★</div><blockquote>“Me encantó todo!!! El lugar es hermoso, la comida estuvo increíble! y el servicio excelente! Tiene un ambiente súper lindo y elegante, pero a la vez acogedor. Definitivamente vamos a regresar!”</blockquote><figcaption>Kelysmar R. · Google</figcaption></figure>
-      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" aria-label="5 stars">★★★★★</div><blockquote>“Great place to eat real Argentinian dishes. The ambiance is amazing, the service is 10 out of 10 and the quality of food is outstanding.”</blockquote><figcaption>Pilar M. · Google</figcaption></figure>
-      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" aria-label="5 stars">★★★★★</div><blockquote>“Una cosa más rica que la otra. Mucho lugar para estacionar. Ambiente relajado y elegante. Ideal para ir en familia en pareja o con amigos. El barrio necesitaba algo así.”</blockquote><figcaption>Lisandro L. · Google</figcaption></figure>
-      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" aria-label="5 stars">★★★★★</div><blockquote>“Great food and atmosphere! The staff is super friendly. Loved the outside skirt steak and can’t wait to come back to try their desserts. Glad we have such a great dining option around us!”</blockquote><figcaption>Marcel M. · Google</figcaption></figure>
-      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" aria-label="5 stars">★★★★★</div><blockquote>“I ordered the Vacío (Flap Steak), and it was my first time trying this cut. The meat was perfectly cooked, tender, juicy, and packed with flavor.”</blockquote><figcaption>Leslie F. · Google</figcaption></figure>
-      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" aria-label="5 stars">★★★★★</div><blockquote>“Great Argentinian restaurant and true to our country! The service is amazing, Very authentic and abundant plates!”</blockquote><figcaption>Julieta S. · Google</figcaption></figure>
-      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" aria-label="5 stars">★★★★★</div><blockquote>“Absolutely delicious food. Parillada was great, milanesa delicious. The service was wonderful.”</blockquote><figcaption>Andrea S. · Google</figcaption></figure>
-      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" aria-label="5 stars">★★★★★</div><blockquote>“5 STARS!!! enough said. Food was delicious, and the portions were plenty. I highly recommend this restaurant.”</blockquote><figcaption>Eleanor S. · Google</figcaption></figure>
+  <div class="rv" id="rv" role="region" aria-roledescription="carousel" aria-label="Guest reviews">
+      <figure class="rv-slide"><div class="rv-stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>“Me encantó todo!!! El lugar es hermoso, la comida estuvo increíble! y el servicio excelente! Tiene un ambiente súper lindo y elegante, pero a la vez acogedor. Definitivamente vamos a regresar!”</blockquote><figcaption>Kelysmar R. · Google</figcaption></figure>
+      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>“Great place to eat real Argentinian dishes. The ambiance is amazing, the service is 10 out of 10 and the quality of food is outstanding.”</blockquote><figcaption>Pilar M. · Google</figcaption></figure>
+      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>“Una cosa más rica que la otra. Mucho lugar para estacionar. Ambiente relajado y elegante. Ideal para ir en familia en pareja o con amigos. El barrio necesitaba algo así.”</blockquote><figcaption>Lisandro L. · Google</figcaption></figure>
+      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>“Great food and atmosphere! The staff is super friendly. Loved the outside skirt steak and can’t wait to come back to try their desserts. Glad we have such a great dining option around us!”</blockquote><figcaption>Marcel M. · Google</figcaption></figure>
+      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>“I ordered the Vacío (Flap Steak), and it was my first time trying this cut. The meat was perfectly cooked, tender, juicy, and packed with flavor.”</blockquote><figcaption>Leslie F. · Google</figcaption></figure>
+      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>“Great Argentinian restaurant and true to our country! The service is amazing, Very authentic and abundant plates!”</blockquote><figcaption>Julieta S. · Google</figcaption></figure>
+      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>“Absolutely delicious food. Parillada was great, milanesa delicious. The service was wonderful.”</blockquote><figcaption>Andrea S. · Google</figcaption></figure>
+      <figure class="rv-slide" aria-hidden="true"><div class="rv-stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>“5 STARS!!! enough said. Food was delicious, and the portions were plenty. I highly recommend this restaurant.”</blockquote><figcaption>Eleanor S. · Google</figcaption></figure>
   </div>
   <div class="rv-dots" id="rv-dots"></div>
   <div class="cta-row" style="margin-top:32px">
@@ -585,8 +630,10 @@ html[lang="es"] [data-l="en"]{display:none}
     document.documentElement.classList.add('js-rv');
     s.forEach(function(_,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Review '+(k+1));b.onclick=function(){go(k);restart();};dots.appendChild(b);});
     function go(k){s[i].classList.remove('on');s[i].setAttribute('aria-hidden','true');dots.children[i].removeAttribute('aria-current');i=(k+s.length)%s.length;s[i].classList.add('on');s[i].removeAttribute('aria-hidden');dots.children[i].setAttribute('aria-current','true');}
-    function restart(){clearInterval(t);t=setInterval(function(){go(i+1)},6000);}
+    var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function restart(){clearInterval(t);if(!still)t=setInterval(function(){go(i+1)},7000);}
     box.addEventListener('mouseenter',function(){clearInterval(t)}); box.addEventListener('mouseleave',restart);
+    box.addEventListener('focusin',function(){clearInterval(t)}); box.addEventListener('focusout',restart);
     go(0); restart();
   })();
   </script>
@@ -607,20 +654,35 @@ html[lang="es"] [data-l="en"]{display:none}
 
 <footer><div class="wrap">
   <div>
-    <div class="mark" style="margin-bottom:14px">HERENCIA<small>ARGENTINA · STEAKHOUSE</small></div>
+    <div class="mark" style="margin-bottom:14px">HERENCIA<small> ARGENTINA · STEAKHOUSE</small></div>
     4372 N State Rd 7, Coral Springs, FL 33073 · <a href="tel:+19545739212" style="white-space:nowrap">(954) 573-9212</a> · <a href="mailto:info@herenciasteakhouse.com">info@herenciasteakhouse.com</a>
   </div>
   <div style="display:flex;gap:20px;flex-wrap:wrap">
-    <a href="https://www.instagram.com/herenciasteak/">Instagram</a> <a href="https://www.facebook.com/profile.php?id=61596795687360">Facebook</a>
-    <a href="https://www.google.com/maps/search/?api=1&query=Herencia+Argentina+Steakhouse+Coral+Springs"><span data-l="en">Leave a review</span><span data-l="es">Dejanos tu reseña</span></a>
+    <a href="https://www.instagram.com/herenciasteak/" target="_blank" rel="noopener">Instagram</a> <a href="https://www.facebook.com/profile.php?id=61596795687360" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://g.page/r/CY5mD4NB5OSrEBM/review" target="_blank" rel="noopener"><span data-l="en">Leave a review</span><span data-l="es">Dejanos tu reseña</span></a>
   </div>
 </div></footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a class="btn btn-solid" href="#reserve"><span data-l="en">Reserve</span><span data-l="es">Reservar</span></a>
+  <a class="btn btn-ghost" href="tel:+19545739212"><span data-l="en">Call</span><span data-l="es">Llamar</span></a>
+</nav>
 
 <script>
 (function(){
   var root=document.documentElement, en=document.getElementById('lang-en'), es=document.getElementById('lang-es');
   function setLang(l){root.lang=l;en.setAttribute('aria-pressed',l==='en');es.setAttribute('aria-pressed',l==='es');try{localStorage.setItem('herencia-lang',l)}catch(e){}}
   en.onclick=function(){setLang('en')}; es.onclick=function(){setLang('es')};
+
+  // Mobile menu
+  var nav=document.querySelector('header.nav'), nt=document.getElementById('nav-toggle');
+  function navSet(o){nav.classList.toggle('open',o);nt.setAttribute('aria-expanded',o);}
+  nt.onclick=function(){navSet(!nav.classList.contains('open'))};
+  document.querySelectorAll('#nav-links a').forEach(function(a){a.addEventListener('click',function(){navSet(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){navSet(false);nt.focus();}});
+  // Hide the mobile action bar while the booking widget is on screen
+  var mbar=document.getElementById('mbar'), rs=document.getElementById('reserve');
+  if(mbar&&rs&&'IntersectionObserver' in window){new IntersectionObserver(function(e){mbar.classList.toggle('hide',e[0].isIntersecting)}).observe(rs);}
   var saved=null; try{saved=localStorage.getItem('herencia-lang')}catch(e){}
   setLang(saved||((navigator.language||'').toLowerCase().indexOf('es')===0?'es':'en'));
 
