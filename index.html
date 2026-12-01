@@ -242,6 +242,14 @@ html[lang="es"] [data-l="en"]{display:none}
 @media (max-width:700px){.wgrid{grid-template-columns:1fr}.mprice{font-size:17px}}
 @media (max-width:640px){.res-card{padding:20px}.res-row3,.res-row3.res-eq{grid-template-columns:1fr}}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2788361208249132');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2788361208249132&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 <a class="skip" href="#top"><span data-l="en">Skip to content</span><span data-l="es">Ir al contenido</span></a>
@@ -840,6 +848,16 @@ html[lang="es"] [data-l="en"]{display:none}
       });
   });
 })();
+</script>
+<script>
+/* Conversion events: Reserve buttons -> Schedule, phone links -> Contact */
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a');
+  if(!a||!window.fbq)return;
+  var h=a.getAttribute('href')||'';
+  if(h==='#reserve'){fbq('track','Schedule',{content_name:'reserve_button'});}
+  else if(h.indexOf('tel:')===0){fbq('track','Contact',{content_name:'phone_click'});}
+});
 </script>
 </body>
 </html>
