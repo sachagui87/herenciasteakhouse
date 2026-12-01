@@ -855,7 +855,7 @@ fbq('track','PageView');
     b.addEventListener('keydown',function(e){var k=e.key,j=k==='ArrowRight'?i+1:k==='ArrowLeft'?i-1:-9;if(j===-9)return;e.preventDefault();show(tabs[(j+tabs.length)%tabs.length],true);});
   });
   var lt=document.getElementById('mt-lunch');
-  if(location.hash==='#lunch'&&lt){show(lt);var mn=document.getElementById('menu');if(mn)mn.scrollIntoView();}else{show(tabs[0]);}
+  if((location.hash==='#lunch'||/[?&]tab=lunch(&|$)/.test(location.search))&&lt){show(lt);var mn=document.getElementById('menu');if(mn)mn.scrollIntoView();}else{show(tabs[0]);}
 })();
 </script>
 <script>
