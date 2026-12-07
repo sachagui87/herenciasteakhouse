@@ -250,6 +250,14 @@ fbq('track','PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2788361208249132&ev=PageView&noscript=1"></noscript>
 <!-- End Meta Pixel -->
+<!-- Google tag (Google Ads AW-18607406785) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18607406785"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','AW-18607406785');
+</script>
+<!-- End Google tag -->
 </head>
 <body>
 <a class="skip" href="#top"><span data-l="en">Skip to content</span><span data-l="es">Ir al contenido</span></a>
@@ -900,13 +908,22 @@ fbq('track','PageView');
 })();
 </script>
 <script>
-/* Conversion events: Reserve buttons -> Schedule, phone links -> Contact */
+/* Conversion events.
+   Meta: Reserve buttons -> ReserveIntent, phone/WhatsApp -> Contact.
+   Google Ads: phone/WhatsApp -> "Contacto" conversion; Reserve buttons -> reserve_intent (event only, not a conversion). */
 document.addEventListener('click',function(e){
   var a=e.target.closest&&e.target.closest('a');
-  if(!a||!window.fbq)return;
+  if(!a)return;
   var h=a.getAttribute('href')||'';
-  if(h==='#reserve'){fbq('trackCustom','ReserveIntent',{content_name:'reserve_button'});}
-  else if(h.indexOf('tel:')===0){fbq('track','Contact',{content_name:'phone_click'});}
+  var fb=window.fbq, g=window.gtag;
+  if(h==='#reserve'){
+    if(fb)fbq('trackCustom','ReserveIntent',{content_name:'reserve_button'});
+    if(g)gtag('event','reserve_intent');
+  }else if(h.indexOf('tel:')===0||h.indexOf('https://wa.me/')===0){
+    var kind=h.indexOf('tel:')===0?'phone_click':'whatsapp_click';
+    if(fb)fbq('track','Contact',{content_name:kind});
+    if(g)gtag('event','conversion',{send_to:'AW-18607406785/jWdCCI2MqMMdEMH92ahF',event_label:kind});
+  }
 });
 </script>
 </body>
